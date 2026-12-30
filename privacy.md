@@ -35,8 +35,7 @@ to the developer or to anyone else.
 Connecting an account uses Google's own sign-in library. Google states that this
 library can collect your name, email address, phone number, approximate
 location, user and device identifiers and usage data, to sign you in and for
-Google's own statistics. None of it reaches the developer. If you only look at
-the sample sites, you never sign in.
+Google's own statistics. None of it reaches the developer.
 
 ## What stays on the phone
 

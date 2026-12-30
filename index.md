@@ -21,6 +21,4 @@ access and cannot change a site. It also sees your email address, to show which
 account is connected. The numbers go from Google straight to your device, there
 is no server in between. The details are in the [privacy policy](privacy/).
 
-You can look around with sample sites first, without an account.
-
 Query Bloom is an independent app, not made or endorsed by Google.
